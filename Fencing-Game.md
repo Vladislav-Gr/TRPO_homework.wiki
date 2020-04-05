@@ -1,6 +1,6 @@
 
 ***
-# Fencing Game!![Image 1](https://sun9-57.userapi.com/c855636/v855636585/21d977/MoZyEYGZgP4.jpg)
+![Image 1](https://sun9-57.userapi.com/c855636/v855636585/21d977/MoZyEYGZgP4.jpg)
 
 1. [[Установка игры]]
 
