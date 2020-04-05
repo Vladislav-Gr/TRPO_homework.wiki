@@ -1,1 +1,13 @@
-Welcome to the TRPO_homework wiki!
+***
+![Image 1](https://sun9-57.userapi.com/c855636/v855636585/21d977/MoZyEYGZgP4.jpg)
+
+1. [[Установка игры]]
+
+2. [[Как играть]]
+
+3. [[Правила]]
+
+4. [[Отзывы]]
+
+5. [[Разработка игры]]
+
